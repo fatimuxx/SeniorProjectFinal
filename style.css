@@ -271,6 +271,13 @@ main {
   cursor: pointer;
   transition: background-color 0.3s ease;
 }
+/*contact section*/
+.contact-title {
+  margin: 8px 0 32px;
+  color: var(--orange);
+  font-family: "Bebas Neue", Impact, sans-serif;
+  font-size: 40px;
+}
 
 /*footer*/
 
@@ -289,7 +296,6 @@ main {
     display: flex;
     gap: 1rem;
 }
-
 
 
 
