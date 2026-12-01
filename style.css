@@ -170,6 +170,20 @@ main {
   padding: 24px 24px 40px;
 }
 
+.about > div {
+  flex: 1 1 320px;
+  max-width: 480px;
+}
+
+/* homepage images section*/
+
+.coverage-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  gap: 32px;
+}
+
 /*footer*/
 
 .main-footer {
@@ -187,7 +201,11 @@ main {
     display: flex;
     gap: 1rem;
 }
-/*styles for auto,home,life*/
+
+
+
+
+/*styles for auto,home,life seperate pages */
 .coverage-page {
     padding-block: 3rem 4rem;
 }
