@@ -74,16 +74,6 @@ body {
 .logo{
     font-size: 50px;
 }
-.site-header {
-  display: flex;
-  flex-wrap: wrap;
-  justify-content: space-between;
-  align-items: center;
-  gap: 12px 24px;
-  max-width: 1000px;
-  margin: 0 auto;
-  padding: 20px 24px;
-}
 p,h2,h3{
     color: var(--orange-color);
 }
@@ -146,6 +136,17 @@ main {
 
 .main-nav a {
     color: var(--orange-color);
+}
+
+.about-title {
+  margin-bottom: 16px;
+  color: var(--orange);
+  font-family: "Bebas Neue", Impact, sans-serif;
+  font-size: 32px;
+  line-height: 36px;
+  font-weight: 400;
+  letter-spacing: 1px;
+ 
 }
 
 /*footer*/
