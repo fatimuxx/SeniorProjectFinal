@@ -199,6 +199,15 @@ main {
   font-weight: 400;
   letter-spacing: 1px;
 }
+
+/*button styles*/
+.quote-button {
+  display: flex;
+  flex: 0 0 auto;
+  justify-content: center;
+  align-items: center;
+  width: 180px;
+  height: 180px;
 /*footer*/
 
 .main-footer {
