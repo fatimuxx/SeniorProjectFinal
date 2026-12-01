@@ -251,6 +251,12 @@ main {
   border-radius: 0;
 }
 
+/*submit button*/
+#my-submit {
+  align-self: center;
+  width: 180px;
+  height: 48px;
+}
 
 /*footer*/
 
