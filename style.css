@@ -274,9 +274,10 @@ main {
 /*contact section*/
 .contact-title {
   margin: 8px 0 32px;
-  color: var(--orange);
+  color: var(--orange-color);
   font-family: "Bebas Neue", Impact, sans-serif;
   font-size: 40px;
+  text-align: center;
 }
 
 /*footer*/
