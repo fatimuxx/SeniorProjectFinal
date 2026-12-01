@@ -140,10 +140,21 @@ main {
 
 .about-title {
   margin-bottom: 16px;
-  color: var(--orange);
+  color: var(--orange-color);
   font-family: "Bebas Neue", Impact, sans-serif;
   font-size: 32px;
   line-height: 36px;
+  font-weight: 400;
+  letter-spacing: 1px;
+ 
+}
+
+.learn-more-title {
+  margin-bottom: 40px;
+  color: var(--orange-color);
+  font-family: "Bebas Neue", Impact, sans-serif;
+  font-size: 64px;
+  line-height: 72px;
   font-weight: 400;
   letter-spacing: 1px;
  
