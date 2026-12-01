@@ -272,6 +272,7 @@ main {
   transition: background-color 0.3s ease;
 }
 /*contact section*/
+
 .contact-title {
   margin: 8px 0 32px;
   color: var(--orange-color);
@@ -279,7 +280,10 @@ main {
   font-size: 40px;
   text-align: center;
 }
-
+.feedback-title {
+  font-size: 32px;
+}
+  
 /*footer*/
 
 .main-footer {
