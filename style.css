@@ -215,6 +215,8 @@ main {
   font-family: "Bebas Neue", Impact, sans-serif;
   font-size: 28px;
   line-height: 32px;
+  letter-spacing: 1px;
+  text-align: center;
 }
 /*footer*/
 
