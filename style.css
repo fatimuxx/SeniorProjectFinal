@@ -208,6 +208,14 @@ main {
   align-items: center;
   width: 180px;
   height: 180px;
+  margin: 0 auto;
+  border-radius: 90px;
+  background-color: var(--light-purple);
+  color: var(--green-color);
+  font-family: "Bebas Neue", Impact, sans-serif;
+  font-size: 28px;
+  line-height: 32px;
+}
 /*footer*/
 
 .main-footer {
