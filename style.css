@@ -235,6 +235,12 @@ main {
   margin-left: 2px;
   color: var(--orange-color);
 }
+.main-content label,
+.main-content legend {
+  color: #f0d4d4;
+  font-size: 14px;
+  line-height: 20px;
+}
 
 /*footer*/
 
