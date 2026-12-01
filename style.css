@@ -222,6 +222,15 @@ main {
 
 /* get quote form */
 
+.main-content form {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  max-width: 400px;
+  margin: 0 auto 48px;
+  padding: 32px;
+  background-color: #9b4050;
+}
 
 /*footer*/
 
