@@ -159,7 +159,15 @@ main {
   line-height: 72px;
   font-weight: 400;
   letter-spacing: 1px;
+  justify-content: center;
  
+}
+
+.learn-more {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
 }
 .about {
   display: flex;
@@ -181,7 +189,7 @@ main {
   display: flex;
   flex-wrap: wrap;
   justify-content: space-around;
-  gap: 32px;
+  gap: 200px;
 }
 
 /*footer*/
