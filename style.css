@@ -191,7 +191,14 @@ main {
   justify-content: space-around;
   gap: 200px;
 }
-
+.coverage-list h3 {
+  color: var(--orange-color);
+  font-family: "Bebas Neue", Impact, sans-serif;
+  font-size: 32px;
+  line-height: 36px;
+  font-weight: 400;
+  letter-spacing: 1px;
+}
 /*footer*/
 
 .main-footer {
