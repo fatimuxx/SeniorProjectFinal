@@ -259,6 +259,12 @@ main {
   margin-top: 16px;
   border: 0;
   background-color: var(--orange-color);
+  color: var(--green-color);
+  font-size: 28px;
+  line-height: 32px;
+  font-family: "Bebas Neue", Impact, sans-serif;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
 }
 
 /*footer*/
