@@ -250,6 +250,11 @@ main {
    border: 0;
   border-radius: 0;
 }
+.main-content fieldset {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
 
 /*footer*/
 
