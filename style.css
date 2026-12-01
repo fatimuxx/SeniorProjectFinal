@@ -284,11 +284,25 @@ main {
   font-size: 32px;
   padding: 1rem;
 }
+.contact-layout {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 32px 48px;
+  padding: 0 24px 48px;
+  width: 100%;
+  box-sizing: border-box;
+}
 .feedback {
   flex: 1 1 320px;
   max-width: 480px;
 }
-  
+.support {
+  display: flex;
+  flex-direction: column;
+  flex: 0 1 240px;
+  padding-right: 48px;
+}
 
 /*footer*/
 
