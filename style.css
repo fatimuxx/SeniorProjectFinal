@@ -338,6 +338,10 @@ main {
 
 
 /*styles for auto,home,life seperate pages */
+
+.coverage-page__text{
+  font-family: "Oswald", sans-serif;
+}
 .coverage-page {
     padding-block: 3rem 4rem;
 }
