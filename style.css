@@ -297,11 +297,17 @@ main {
   flex: 1 1 320px;
   max-width: 480px;
 }
-.support {
+.support .support-label,
+.support-phone {
   display: flex;
   flex-direction: column;
   flex: 0 1 240px;
-  padding-right: 48px;
+  padding-right: 48px; line-height: 32px;
+  letter-spacing: 2px;
+  font-family: 'Oswald', sans-serif;
+  font-size: 25px;
+  gap: 0;
+
 }
 
 /*footer*/
